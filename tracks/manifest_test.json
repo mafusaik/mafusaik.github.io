@@ -1,6 +1,6 @@
 {
   "baseUrl": "https://mafusaik.github.io/tracks",
-  "version": 11,
+  "version": 12,
   "tracks": [
     {
       "id": "good_with_friends",
@@ -10,7 +10,7 @@
       "durationSec": 81.88,
       "audioPath": "/good_with_friends.m4a",
       "timelinePath": "/good_with_friends_timeline.json",
-      "isPremium": false
+      "isPremium": true
     },
     {
       "id": "dino_dance",
@@ -20,7 +20,7 @@
       "durationSec": 110.0,
       "audioPath": "/dino_dance.m4a",
       "timelinePath": "/dino_dance_timeline.json",
-      "isPremium": false
+      "isPremium": true
     },
     {
       "id": "make_it_fresh",
@@ -30,7 +30,7 @@
       "durationSec": 150.8,
       "audioPath": "/make_it_fresh.m4a",
       "timelinePath": "/make_it_fresh_timeline.json",
-      "isPremium": false
+      "isPremium": true
     },
     {
       "id": "at_a_restaurant",
