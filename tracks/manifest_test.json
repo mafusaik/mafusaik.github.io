@@ -1,6 +1,6 @@
 {
   "baseUrl": "https://mafusaik.github.io/tracks",
-  "version": 12,
+  "version": 13,
   "tracks": [
     {
       "id": "good_with_friends",
@@ -130,7 +130,7 @@
       "durationSec": 87.04,
       "audioPath": "/closer_than_ever.m4a",
       "timelinePath": "/closer_than_ever_timeline.json",
-      "isPremium": true
+      "isPremium": false
     },
     {
       "id": "speaking_honestly",
