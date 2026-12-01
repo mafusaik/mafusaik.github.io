@@ -1,7 +1,17 @@
 {
   "baseUrl": "https://mafusaik.github.io/tracks",
-  "version": 12,
+  "version": 13,
   "tracks": [
+    {
+      "id": "any_weather_is_great",
+      "title": "Any Weather Is Great",
+      "level": "A1",
+      "style": "electro house",
+      "durationSec": 69.56,
+      "audioPath": "/any_weather_is_great.m4a",
+      "timelinePath": "/any_weather_is_great_timeline.json",
+      "isPremium": false
+    },
     {
       "id": "good_with_friends",
       "title": "Good With Friends",
@@ -41,6 +51,16 @@
       "audioPath": "/at_a_restaurant.m4a",
       "timelinePath": "/at_a_restaurant_timeline.json",
       "isPremium": true
+    },
+    {
+      "id": "move_your_body",
+      "title": "Move Your Body",
+      "level": "A2",
+      "style": "electro house",
+      "durationSec": 75.88,
+      "audioPath": "/move_your_body.m4a",
+      "timelinePath": "/move_your_body_timeline.json",
+      "isPremium": false
     },
     {
       "id": "on_the_road",
