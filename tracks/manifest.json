@@ -1,7 +1,17 @@
 {
   "baseUrl": "https://mafusaik.github.io/tracks",
-  "version": 11,
+  "version": 12,
   "tracks": [
+    {
+      "id": "any_weather_is_great",
+      "title": "Any Weather Is Great",
+      "level": "A1",
+      "style": "electro house",
+      "durationSec": 69.56,
+      "audioPath": "/any_weather_is_great.m4a",
+      "timelinePath": "/any_weather_is_great_timeline.json",
+      "isPremium": true
+    },
     {
       "id": "good_with_friends",
       "title": "Good With Friends",
@@ -10,7 +20,7 @@
       "durationSec": 81.88,
       "audioPath": "/good_with_friends.m4a",
       "timelinePath": "/good_with_friends_timeline.json",
-      "isPremium": false
+      "isPremium": true
     },
     {
       "id": "dino_dance",
@@ -20,7 +30,7 @@
       "durationSec": 110.0,
       "audioPath": "/dino_dance.m4a",
       "timelinePath": "/dino_dance_timeline.json",
-      "isPremium": false
+      "isPremium": true
     },
     {
       "id": "make_it_fresh",
@@ -43,6 +53,16 @@
       "isPremium": true
     },
     {
+      "id": "move_your_body",
+      "title": "Move Your Body",
+      "level": "A2",
+      "style": "electro house",
+      "durationSec": 75.88,
+      "audioPath": "/move_your_body.m4a",
+      "timelinePath": "/move_your_body_timeline.json",
+      "isPremium": true
+    },
+    {
       "id": "on_the_road",
       "title": "On the Road",
       "level": "A2",
@@ -50,7 +70,7 @@
       "durationSec": 93.56,
       "audioPath": "/on_the_road.m4a",
       "timelinePath": "/on_the_road_timeline.json",
-      "isPremium": false
+      "isPremium": true
     },
     {
       "id": "pirates_treasure",
@@ -110,7 +130,7 @@
       "durationSec": 82.76,
       "audioPath": "/turning_a_new_page.m4a",
       "timelinePath": "/turning_a_new_page_timeline.json",
-      "isPremium": false
+      "isPremium": true
     },
     {
       "id": "break_the_pattern",
