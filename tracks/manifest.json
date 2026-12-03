@@ -1,7 +1,67 @@
 {
   "baseUrl": "https://mafusaik.github.io/tracks",
-  "version": 12,
+  "version": 13,
   "tracks": [
+    {
+      "id": "closer_even_closer",
+      "title": "Closer, Even Closer",
+      "level": "A2",
+      "style": "dance-pop",
+      "durationSec": 121.6,
+      "audioPath": "/closer_even_closer.m4a",
+      "timelinePath": "/closer_even_closer_timeline.json",
+      "isPremium": true
+    },
+    {
+      "id": "again_and_again",
+      "title": "Again and Again",
+      "level": "B1",
+      "style": "dance-pop",
+      "durationSec": 92.4,
+      "audioPath": "/again_and_again.m4a",
+      "timelinePath": "/again_and_again_timeline.json",
+      "isPremium": true
+    },
+    {
+      "id": "forbidden_fruit",
+      "title": "Forbidden Fruit",
+      "level": "B1",
+      "style": "electro-funk",
+      "durationSec": 99.6,
+      "audioPath": "/forbidden_fruit.m4a",
+      "timelinePath": "/forbidden_fruit_timeline.json",
+      "isPremium": true
+    },
+    {
+      "id": "my_weakness",
+      "title": "My Weakness",
+      "level": "B1",
+      "style": "electro-funk",
+      "durationSec": 83.2,
+      "audioPath": "/my_weakness.m4a",
+      "timelinePath": "/my_weakness_timeline.json",
+      "isPremium": true
+    },
+    {
+      "id": "one_more_dance",
+      "title": "One More Dance",
+      "level": "B1",
+      "style": "electronic dance",
+      "durationSec": 61.2,
+      "audioPath": "/one_more_dance.m4a",
+      "timelinePath": "/one_more_dance_timeline.json",
+      "isPremium": true
+    },
+    {
+      "id": "something_about_you",
+      "title": "Something About You",
+      "level": "B1",
+      "style": "dance-pop",
+      "durationSec": 64.4,
+      "audioPath": "/something_about_you.m4a",
+      "timelinePath": "/something_about_you_timeline.json",
+      "isPremium": true
+    },
     {
       "id": "any_weather_is_great",
       "title": "Any Weather Is Great",
@@ -30,16 +90,6 @@
       "durationSec": 110.0,
       "audioPath": "/dino_dance.m4a",
       "timelinePath": "/dino_dance_timeline.json",
-      "isPremium": true
-    },
-    {
-      "id": "make_it_fresh",
-      "title": "Make It Fresh",
-      "level": "A1",
-      "style": "lo-fi jazz",
-      "durationSec": 150.8,
-      "audioPath": "/make_it_fresh.m4a",
-      "timelinePath": "/make_it_fresh_timeline.json",
       "isPremium": true
     },
     {
