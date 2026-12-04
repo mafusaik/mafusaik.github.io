@@ -1,7 +1,17 @@
 {
   "baseUrl": "https://mafusaik.github.io/tracks",
-  "version": 13,
+  "version": 14,
   "tracks": [
+    {
+      "id": "now_or_never",
+      "title": "Now or Never",
+      "level": "A2",
+      "style": "pop",
+      "durationSec": 86.6,
+      "audioPath": "/now_or_never.m4a",
+      "timelinePath": "/now_or_never_timeline.json",
+      "isPremium": true
+    },
     {
       "id": "closer_even_closer",
       "title": "Closer, Even Closer",
@@ -83,13 +93,33 @@
       "isPremium": true
     },
     {
+      "id": "nice_to_meet_you",
+      "title": "Nice to Meet You",
+      "level": "A1",
+      "style": "dance-pop",
+      "durationSec": 71.6,
+      "audioPath": "/nice_to_meet_you.m4a",
+      "timelinePath": "/nice_to_meet_you_timeline.json",
+      "isPremium": true
+    },
+    {
       "id": "dino_dance",
       "title": "Dino Dance (for kids)",
       "level": "A1",
-      "style": "kids",
+      "style": "kids pop",
       "durationSec": 110.0,
       "audioPath": "/dino_dance.m4a",
       "timelinePath": "/dino_dance_timeline.json",
+      "isPremium": true
+    },
+    {
+      "id": "roll_a_snowball",
+      "title": "Roll a Snowball (for kids)",
+      "level": "A1",
+      "style": "kids pop",
+      "durationSec": 50.8,
+      "audioPath": "/roll_a_snowball.m4a",
+      "timelinePath": "/roll_a_snowball_timeline.json",
       "isPremium": true
     },
     {
@@ -100,6 +130,16 @@
       "durationSec": 77.6,
       "audioPath": "/at_a_restaurant.m4a",
       "timelinePath": "/at_a_restaurant_timeline.json",
+      "isPremium": true
+    },
+    {
+      "id": "got_it_wrong",
+      "title": "Got It Wrong",
+      "level": "A2",
+      "style": "kids pop",
+      "durationSec": 39.92,
+      "audioPath": "/got_it_wrong.m4a",
+      "timelinePath": "/got_it_wrong_timeline.json",
       "isPremium": true
     },
     {
@@ -126,7 +166,7 @@
       "id": "pirates_treasure",
       "title": "Pirate's Treasure (for kids)",
       "level": "A2",
-      "style": "kids",
+      "style": "kids pop",
       "durationSec": 92.8,
       "audioPath": "/pirates_treasure.m4a",
       "timelinePath": "/pirates_treasure_timeline.json",
@@ -143,6 +183,16 @@
       "isPremium": true
     },
     {
+      "id": "stars_shine_bright",
+      "title": "Stars Shine Bright",
+      "level": "A2",
+      "style": "pop-rock",
+      "durationSec": 76.0,
+      "audioPath": "/stars_shine_bright.m4a",
+      "timelinePath": "/stars_shine_bright_timeline.json",
+      "isPremium": true
+    },
+    {
       "id": "ask_for_it",
       "title": "Ask for It",
       "level": "B1",
@@ -150,6 +200,46 @@
       "durationSec": 209.12,
       "audioPath": "/ask_for_it.m4a",
       "timelinePath": "/ask_for_it_timeline.json",
+      "isPremium": true
+    },
+    {
+      "id": "back_in_the_day",
+      "title": "Back in the Day",
+      "level": "B1",
+      "style": "electro house",
+      "durationSec": 69.76,
+      "audioPath": "/back_in_the_day.m4a",
+      "timelinePath": "/back_in_the_day_timeline.json",
+      "isPremium": true
+    },
+    {
+      "id": "welcome_home",
+      "title": "Welcome Home",
+      "level": "B1",
+      "style": "future house",
+      "durationSec": 105.2,
+      "audioPath": "/welcome_home.m4a",
+      "timelinePath": "/welcome_home_timeline.json",
+      "isPremium": true
+    },
+    {
+      "id": "log_off",
+      "title": "Log Off",
+      "level": "B1",
+      "style": "electro house",
+      "durationSec": 96.84,
+      "audioPath": "/log_off.m4a",
+      "timelinePath": "/log_off_timeline.json",
+      "isPremium": true
+    },
+    {
+      "id": "join_the_parade",
+      "title": "Join the Parade",
+      "level": "B1",
+      "style": "Irish folk pop",
+      "durationSec": 63.44,
+      "audioPath": "/join_the_parade.m4a",
+      "timelinePath": "/join_the_parade_timeline.json",
       "isPremium": true
     },
     {
