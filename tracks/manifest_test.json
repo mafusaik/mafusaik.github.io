@@ -1,7 +1,97 @@
 {
   "baseUrl": "https://mafusaik.github.io/tracks",
-  "version": 14,
+  "version": 15,
   "tracks": [
+    {
+      "id": "nice_to_meet_you",
+      "title": "Nice to Meet You",
+      "level": "A1",
+      "style": "dance-pop",
+      "durationSec": 71.6,
+      "audioPath": "/nice_to_meet_you.m4a",
+      "timelinePath": "/nice_to_meet_you_timeline.json",
+      "isPremium": false
+    },
+    {
+      "id": "stars_shine_bright",
+      "title": "Stars Shine Bright",
+      "level": "A2",
+      "style": "pop-rock",
+      "durationSec": 76.0,
+      "audioPath": "/stars_shine_bright.m4a",
+      "timelinePath": "/stars_shine_bright_timeline.json",
+      "isPremium": false
+    },
+    {
+      "id": "roll_a_snowball",
+      "title": "Roll a Snowball (for kids)",
+      "level": "A1",
+      "style": "kids pop",
+      "durationSec": 50.8,
+      "audioPath": "/roll_a_snowball.m4a",
+      "timelinePath": "/roll_a_snowball_timeline.json",
+      "isPremium": false
+    },
+    {
+      "id": "got_it_wrong",
+      "title": "Got It Wrong",
+      "level": "A2",
+      "style": "kids pop",
+      "durationSec": 39.92,
+      "audioPath": "/got_it_wrong.m4a",
+      "timelinePath": "/got_it_wrong_timeline.json",
+      "isPremium": false
+    },
+    {
+      "id": "now_or_never",
+      "title": "Now or Never",
+      "level": "A2",
+      "style": "pop",
+      "durationSec": 86.6,
+      "audioPath": "/now_or_never.m4a",
+      "timelinePath": "/now_or_never_timeline.json",
+      "isPremium": false
+    },
+    {
+      "id": "back_in_the_day",
+      "title": "Back in the Day",
+      "level": "B1",
+      "style": "electro house",
+      "durationSec": 69.76,
+      "audioPath": "/back_in_the_day.m4a",
+      "timelinePath": "/back_in_the_day_timeline.json",
+      "isPremium": false
+    },
+    {
+      "id": "welcome_home",
+      "title": "Welcome Home",
+      "level": "B1",
+      "style": "future house",
+      "durationSec": 105.2,
+      "audioPath": "/welcome_home.m4a",
+      "timelinePath": "/welcome_home_timeline.json",
+      "isPremium": false
+    },
+    {
+      "id": "log_off",
+      "title": "Log Off",
+      "level": "B1",
+      "style": "electro house",
+      "durationSec": 96.84,
+      "audioPath": "/log_off.m4a",
+      "timelinePath": "/log_off_timeline.json",
+      "isPremium": false
+    },
+    {
+      "id": "join_the_parade",
+      "title": "Join the Parade",
+      "level": "B1",
+      "style": "Irish folk pop",
+      "durationSec": 63.44,
+      "audioPath": "/join_the_parade.m4a",
+      "timelinePath": "/join_the_parade_timeline.json",
+      "isPremium": false
+    },
     {
       "id": "forbidden_fruit",
       "title": "Forbidden Fruit",
