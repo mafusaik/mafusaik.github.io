@@ -1,6 +1,6 @@
 {
   "baseUrl": "https://mafusaik.github.io/tracks",
-  "version": 14,
+  "version": 15,
   "tracks": [
     {
       "id": "now_or_never",
@@ -10,7 +10,7 @@
       "durationSec": 86.6,
       "audioPath": "/now_or_never.m4a",
       "timelinePath": "/now_or_never_timeline.json",
-      "isPremium": true
+      "isPremium": false
     },
     {
       "id": "closer_even_closer",
@@ -290,7 +290,7 @@
       "durationSec": 87.04,
       "audioPath": "/closer_than_ever.m4a",
       "timelinePath": "/closer_than_ever_timeline.json",
-      "isPremium": false
+      "isPremium": true
     },
     {
       "id": "speaking_honestly",
